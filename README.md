@@ -1,99 +1,80 @@
-<div align="center">
+# Khine Zar Thwe
 
-<h1>Hi, I'm Khine Zar Thwe 👋</h1>
+**Software Engineer · System Analyst · .NET Developer**
 
-<h3>Software Engineer | System Analyst | .NET Developer</h3>
+I'm a Software Engineer with over 10 years of experience in software development, system analysis, application modernisation and production support. I work mainly with C#, .NET, SQL, Entity Framework and REST APIs, and I have hands-on experience with system integration, testing and release preparation. I recently completed my Master of Computer and Information Sciences with First Class Honours at Auckland University of Technology (AUT), where I gained further experience in cloud computing, data science, machine learning and AI. I am currently strengthening my skills in Microsoft Azure, React, TypeScript, Docker and AI technologies.
 
-</div>
+[Connect on LinkedIn](https://www.linkedin.com/in/khine-zar-thwe)
 
----
+## Tech Stack
 
-<h2>👩‍💻 About Me</h2>
+| Area | Technologies |
+|------|--------------|
+| **Backend** | C#, .NET, ASP.NET Core, Entity Framework, REST APIs, Node.js, Express, Prisma |
+| **Frontend** | React, TypeScript, JavaScript, HTML, CSS |
+| **Database** | SQL Server, PostgreSQL, Oracle, SQLite |
+| **Cloud & DevOps** | Microsoft Azure, Docker, Git, GitHub |
+| **AI & Data** | Python, Machine Learning, NLP, LLMs |
 
-I'm a Software Engineer based in Auckland, New Zealand, with over 10 years of experience in software development, system analysis, application modernisation, and production support. My professional experience includes C#, .NET, SQL, Entity Framework, REST APIs, system integration, application development, testing, release preparation, and production support. I recently completed my Master of Computer and Information Sciences with First Class Honours at Auckland University of Technology (AUT), where I developed further experience in cloud computing, data science, machine learning, and AI. I am currently strengthening my skills in Microsoft Azure,React, TypeScript, Docker, and AI technologies.
-
----
-
-<h2>🛠️ Tech Stack</h2>
-
-<p><strong>Frontend:</strong> React · TypeScript · JavaScript · HTML · CSS</p>
-
-<p><strong>Backend:</strong> C# · .NET · ASP.NET Core · REST APIs · Entity Framework</p>
-
-<p><strong>Database:</strong> SQL Server · PostgreSQL · Oracle</p>
-
-<p><strong>Cloud & Tools:</strong> Microsoft Azure · Docker · Git · GitHub </p>
-
-<p><strong>AI & Data:</strong> Python · LLMs · NLP · Machine Learning</p>
-
----
-
-<h2>📌 Selected Projects</h2>
+## Featured Projects
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-<h3>Archer</h3>
+### RetailPOS
 
-<p>
-A freelance job marketplace application that connects clients with freelancers,
-allowing users to discover freelance opportunities, manage job listings, and
-interact through a modern web application.
-</p>
+Point-of-sale system for a small retail shop. Cashiers search products and record sales; managers maintain the product catalogue (NZD, 15% GST included).
 
-<p>
-The project was developed using an AI-agent-assisted workflow, with AI agents
-supporting application design, implementation, debugging, and development tasks.
-</p>
+Built with Clean Architecture (Api, Core, Data), user stories with acceptance criteria, a pull request per feature, and unit tests for every business rule.
 
-<p>
-<strong>Technologies</strong><br>
-React · Vite · TypeScript · REST API · AI Agents
-</p>
+**Status:** In progress. Sales, Azure Service Bus and Azure Functions reporting are next.
 
-<p>
-<a href="https://github.com/khinezarthwedev/archer">View Project →</a>
-</p>
+`C#` `.NET 10` `ASP.NET Core` `EF Core` `SQL Server` `xUnit` `Azure`
+
+[View Project →](https://github.com/khinezarthwedev/RetailPOS)
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>LLM Explanation Trustworthiness</h3>
+### LLM Explanation Trustworthiness
 
-<p>
-My Master's dissertation project at AUT focused on evaluating the trustworthiness of Large Language Model explanations in fact verification.
-</p>
+Master's dissertation at AUT. A framework that evaluates how trustworthy LLM explanations are in fact verification, comparing LLaMA-3.1-8B and GPT-4o-mini against a DistilBERT baseline on the FEVER dataset.
 
-<p>
-<strong>Research focus:</strong> Evidence Grounding · Logical Consistency · Hallucination Risk
-</p>
+**Measures:** evidence grounding, logical consistency and hallucination risk.
 
-<p>
-<strong>Technologies:</strong> Python · NLP · Machine Learning · LLMs · Data Analysis
-</p>
+`Python` `NLP` `Machine Learning` `LLMs` `Transformers`
+
+[View Project →](https://github.com/khinezarthwedev/llm-explanation-trustworthiness)
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### Archer
+
+Freelance job marketplace that connects clients with freelancers, with job discovery and listing management. Developed with an AI-agent-assisted workflow covering design, implementation and debugging.
+
+`React` `Vite` `TypeScript` `REST API`
+
+[View Project →](https://github.com/khinezarthwedev/archer)
+
+</td>
+<td width="50%" valign="top">
+
+### Korero
+
+Social media app with registration, posts, comments, likes, follows and profile editing. React client with a separate REST API secured by JWT authentication.
+
+`React` `TypeScript` `React Query` `MUI` `Node.js` `Express` `Prisma` `SQLite`
+
+[View Client →](https://github.com/khinezarthwedev/korero) &nbsp;·&nbsp; [View API →](https://github.com/khinezarthwedev/korero-api)
+
+</td>
 </tr>
 </table>
 
----
+## Open to Work
 
-<h2>📬 Connect</h2>
-
-<p>
-  <a href="https://www.linkedin.com/in/khine-zar-thwe">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>  
-</p>
-
----
-
-<div align="center">
-
-<strong>Open to Software Engineer and .NET Developer opportunities in New Zealand.</strong>
-
-</div>
+Open to Software Engineer and .NET Developer roles in New Zealand.
