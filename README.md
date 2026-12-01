@@ -26,7 +26,7 @@ I'm a Software Engineer with over 10 years of experience in software development
 
 Point-of-sale system for a small retail shop. Cashiers search products and record sales; managers maintain the product catalogue (NZD, 15% GST included).
 
-Built with Clean Architecture (Api, Core, Data), user stories with acceptance criteria, a pull request per feature, and unit tests for every business rule.
+Built with Clean Architecture (Api, Core, Data), planned from user stories with acceptance criteria, and covered by unit tests for every business rule.
 
 **Status:** In progress. Sales, Azure Service Bus and Azure Functions reporting are next.
 
