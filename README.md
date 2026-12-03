@@ -1,4 +1,4 @@
-# Khine Zar Thwe
+# Khine Zar Thwe <img src="https://komarev.com/ghpvc/?username=khinezarthwedev&label=Views&color=blue&style=flat-square" alt="Views" />
 
 **Software Engineer · System Analyst · .NET Developer**
 
