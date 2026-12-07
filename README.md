@@ -46,6 +46,7 @@ Master's dissertation at AUT. A framework that evaluates how trustworthy LLM exp
 `Python` `NLP` `Machine Learning` `LLMs` `Transformers`
 
 [View Project →](https://github.com/khinezarthwedev/llm-explanation-trustworthiness)
+&nbsp;·&nbsp;
 <a
   href="./documents/COMP971_Khine_Zar_Thwe_24245453_Trustworthiness_LLM_Explanations.pdf"
   target="_blank"
