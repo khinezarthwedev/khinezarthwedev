@@ -1,87 +1,59 @@
-# Khine Zar Thwe <img src="https://komarev.com/ghpvc/?username=khinezarthwedev&label=Views&color=blue&style=flat-square" alt="Views" />
+# Khine Zar Thwe
 
-**Software Engineer · System Analyst · .NET Developer**
+**Software Engineer · System Analyst · .NET Developer** | New Zealand
 
-I'm a Software Engineer with over 10 years of experience in software development, system analysis, application modernisation and production support. I work mainly with C#, .NET, SQL, Entity Framework and REST APIs, and I have hands-on experience with system integration, testing and release preparation. I recently completed my Master of Computer and Information Sciences with First Class Honours at Auckland University of Technology (AUT), where I gained further experience in cloud computing, data science, machine learning and AI. I am currently strengthening my skills in Microsoft Azure, React, TypeScript, Docker and AI technologies.
+I am a software engineer with over 10 years of experience in software development, system analysis, application modernisation and production support. I work mainly with C#, .NET, SQL and REST APIs, from understanding requirements through to testing and release.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/khine-zar-thwe)
+I recently completed a Master of Computer and Information Sciences with First Class Honours at Auckland University of Technology (AUT). My dissertation studied how far we can trust the explanations given by large language models.
 
-## Tech Stack
+[LinkedIn](https://www.linkedin.com/in/khine-zar-thwe)
 
-| Area | Technologies |
-|------|--------------|
-| **Backend** | C#, .NET, ASP.NET Core, Entity Framework, REST APIs, Node.js, Express, Prisma |
-| **Frontend** | React, TypeScript, JavaScript, HTML, CSS |
-| **Database** | SQL Server, PostgreSQL, Oracle, SQLite |
-| **Cloud & DevOps** | Microsoft Azure, Docker, Git, GitHub |
-| **AI & Data** | Python, Machine Learning, NLP, LLMs |
+## Featured projects
 
-## Featured Projects
+### StyleHub
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A web app that brings products from several fictional fashion stores into one catalogue. Shoppers search in plain English and get complete outfit ideas, each with a short reason.
 
-### RetailPOS
+- AI reads the request, while price, size, category and colour are applied as strict filters in SQL
+- Outfits are scored by unit-tested C# rules, then AI chooses the best ones and explains them
+- Search and outfit ideas keep working without AI, using keywords and rules
 
-Point-of-sale system for a small retail shop. Cashiers search products and record sales; managers maintain the product catalogue (NZD, 15% GST included).
+**Tech:** C#, ASP.NET Core, EF Core, PostgreSQL with pgvector, Azure OpenAI, React, TypeScript, Docker, xUnit, GitHub Actions
 
-Built with Clean Architecture (Api, Core, Data), planned from user stories with acceptance criteria, and covered by unit tests for every business rule.
+**Status:** Finishing touches in progress. Code to be published soon.
 
-**Status:** In progress. Sales, Azure Service Bus and Azure Functions reporting are next.
+<img src="images/stylehub-outfits.jpg" alt="StyleHub outfit ideas for a smart casual winter dinner under $500" width="700">
 
-`C#` `.NET 10` `ASP.NET Core` `EF Core` `SQL Server` `xUnit` `Azure`
+### Trustworthiness of LLM Explanations
 
-[View Project →](https://github.com/khinezarthwedev/RetailPOS)
+My master's dissertation. It proposes a framework that measures how trustworthy AI explanations are when checking facts, comparing LLaMA-3.1-8B and GPT-4o-mini with a DistilBERT baseline on the FEVER dataset.
 
-</td>
-<td width="50%" valign="top">
+- Measures three things: use of evidence, logical consistency and hallucination risk
+- Looks for correct answers that come with untrustworthy explanations
 
-### LLM Explanation Trustworthiness
+**Tech:** Python, NLP, Transformers, LLMs
 
-Master's dissertation at AUT. A framework that evaluates how trustworthy LLM explanations are in fact verification, comparing LLaMA-3.1-8B and GPT-4o-mini against a DistilBERT baseline on the FEVER dataset.
-
-**Measures:** evidence grounding, logical consistency and hallucination risk.
-
-`Python` `NLP` `Machine Learning` `LLMs` `Transformers`
-
-[View Project →](https://github.com/khinezarthwedev/llm-explanation-trustworthiness)
-&nbsp;·&nbsp;
-<a
-  href="./documents/COMP971_Khine_Zar_Thwe_24245453_Trustworthiness_LLM_Explanations.pdf"
-  target="_blank"
-  rel="noopener noreferrer">
-  Research Paper ↗
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[Read the paper (PDF)](documents/trustworthiness-of-llm-explanations.pdf)
 
 ### Archer
 
-Freelance job marketplace that connects clients with freelancers, with job discovery and listing management. Developed with an AI-agent-assisted workflow covering design, implementation and debugging.
+A freelance marketplace with a web app, a mobile app and a shared REST API. Clients post jobs, and freelancers find them and send proposals. Built with an AI-assisted workflow.
 
-`React` `Vite` `TypeScript` `REST API`
+**Tech:** React, React Native, TypeScript, Node.js, Express, Prisma, SQLite
 
-[View Project →](https://github.com/khinezarthwedev/archer)
+[Web app](https://github.com/khinezarthwedev/archer-app) · [Mobile app](https://github.com/khinezarthwedev/archer-mobile) · [API](https://github.com/khinezarthwedev/archer-api)
 
-</td>
-<td width="50%" valign="top">
+## Skills
 
-### Korero
+| Area | Details |
+|------|--------------|
+| **Backend** | C#, .NET, ASP.NET Core, Entity Framework, REST APIs, Node.js |
+| **Frontend** | React, TypeScript, JavaScript, HTML, CSS |
+| **Database** | SQL Server, PostgreSQL, Oracle, SQLite |
+| **Cloud and DevOps** | Microsoft Azure, Docker, Git, GitHub Actions |
+| **AI and data** | Azure OpenAI, Python, machine learning, NLP |
+| **Analysis** | Requirements, system integration, testing, release preparation, production support |
 
-Social media app with registration, posts, comments, likes, follows and profile editing. React client with a separate REST API secured by JWT authentication.
+## Open to work
 
-`React` `TypeScript` `React Query` `MUI` `Node.js` `Express` `Prisma` `SQLite`
-
-[View Client →](https://github.com/khinezarthwedev/korero) &nbsp;·&nbsp; [View API →](https://github.com/khinezarthwedev/korero-api)
-
-</td>
-</tr>
-</table>
-
-## Open to Work
-
-Open to Software Engineer and .NET Developer roles in New Zealand.
+I am looking for Software Engineer, .NET Developer and System Analyst roles in New Zealand. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/khine-zar-thwe).
