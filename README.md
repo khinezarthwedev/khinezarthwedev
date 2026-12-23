@@ -33,13 +33,19 @@ My master's dissertation. It proposes a framework that measures how trustworthy 
 
 **Tech:** Python, NLP, Transformers, LLMs
 
+**Main finding:** The more accurate model did not get higher trust scores. GPT-4o-mini gave more correct answers, but LLaMA's explanations scored higher on average.
+
+<img src="images/accuracy-and-trust.png" alt="Chart of accuracy and trustworthiness score. GPT-4o-mini is more accurate, and LLaMA 3.1-8B has higher trust scores on average." width="600">
+
 [Read the paper (PDF)](documents/trustworthiness-of-llm-explanations.pdf)
 
 ### Archer
 
-A freelance marketplace with a web app, a mobile app and a shared REST API. Clients post jobs, and freelancers find them and send proposals. Built with an AI-assisted workflow.
+A freelance marketplace with a web app, a mobile app and a shared REST API. Clients post jobs, and freelancers find them and send proposals. The web app works in English and Burmese. Built with an AI-assisted workflow.
 
 **Tech:** React, React Native, TypeScript, Node.js, Express, Prisma, SQLite
+
+<img src="images/archer-freelancers.png" alt="Archer page for finding freelancers" width="700">
 
 [Web app](https://github.com/khinezarthwedev/archer-app) · [Mobile app](https://github.com/khinezarthwedev/archer-mobile) · [API](https://github.com/khinezarthwedev/archer-api)
 
